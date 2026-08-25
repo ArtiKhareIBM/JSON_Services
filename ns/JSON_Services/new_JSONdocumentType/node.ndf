@@ -53,5 +53,9 @@
       </record>
     </array>
     <value name="modifiable">false</value>
+<value name="is_public">true</value>
+  <value name="favorite">no</value>
+  <value name="deprecated">no</value>
+  <value name="is_visible">true</value>
   </record>
 </Values>
